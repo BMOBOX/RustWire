@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/rw-cli",
+    "crates/rw-core", "crates/rw-peer", "crates/rw-storage", "crates/rw-torrent",
+]
